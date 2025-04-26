@@ -1,3 +1,3 @@
 Welcome to the ExerSights wiki!
 
-Here you can find our exercise references, software report, and hardware requirements.
+Here you can find our exercise references and a software report.

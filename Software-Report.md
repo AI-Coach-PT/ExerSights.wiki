@@ -90,7 +90,7 @@ With landmarks and location data of the user limbs provided by MediaPipe, our ma
 
 Let's consider the Standing Toe Touch exercise, which, as illustrated, uses states like ‘DESCENDING,’ ‘FOLDING,’ ‘TOUCHING,’ and ‘RETURNING.’ A full repetition typically involves moving from the initial ‘STANDING’ state to the ‘DESCENDING’ state as the user begins to bend. To progress towards the toe touch, the user transitions to the ‘FOLDING’ state, bending further at the hips. The ‘TOUCHING’ state is reached when the user extends downwards to touch their toes or reach a target point. To complete the repetition, the user must then move through the ‘RETURNING’ state, gradually straightening back up until they reach the initial ‘STANDING’ state. This completes one full cycle. For instance, if a user has reached the ‘FOLDING’ state but doesn't extend downwards sufficiently to meet the criteria for the ‘TOUCHING’ state, they will not be able to transition directly back to the ‘RETURNING’ state. 
 
-To represent this FSM, we use a JSON data structure. Our current exercise can be found in [this directory](/app/src/utils/exercises/). 
+To represent this FSM, we use a JSON data structure. Our current exercises can be found in [this directory](https://github.com/AI-Coach-PT/ExerSights/tree/main/app/src/utils/exercises). 
 
 To add an exercise, developers can follow these steps:
 

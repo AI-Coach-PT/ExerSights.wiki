@@ -94,7 +94,7 @@ To represent this FSM, we use a JSON data structure. Our current exercise can be
 
 To add an exercise, developers can follow these steps:
 
-1. Create a new exercise file in the [exercise directory](./path/to/exercises).
+1. Create a new exercise file in the [exercise directory](https://github.com/AI-Coach-PT/ExerSights/tree/main/app/src/utils/exercises).
 2. Define the FSM JSON for your exercise. Your FSM should include:
 
    | Field        | Purpose                                                              | Example                                |
@@ -109,7 +109,7 @@ To add an exercise, developers can follow these steps:
    
    Try to use clear and reasonable names for the states, transitions, and angles.
 
-3. Write a check function like the one shown below. This should be fairly straightforward once the exercise FSM JSON has been defined.
+3. Write a check function like the one shown below. Ensure camel case is used for the function name. This should be fairly straightforward once the exercise FSM JSON has been defined.
     ```
     export const checkYourExercise = (landmarks, onFeedbackUpdate, setColor, setCurrAngle1, setRepCount, yourTarget = 75) => {
         yourExerciseInfo.targets["targetAngleName"] = yourTarget;
@@ -127,7 +127,7 @@ To add an exercise, developers can follow these steps:
     };
     ```
 
-4. Find a suitable exercise image for the display and put in in [exercise-cards](/app/src/assets/exercise-cards/). Put a demonstration image for the ideal camera angle in [instructions](/app/src/assets/instructions/).
+4. Find a suitable exercise image for the display and put in in [exercise-cards](https://github.com/AI-Coach-PT/ExerSights/tree/main/app/src/assets/exercise-cards). Put a demonstration image for the ideal camera angle in [instructions](https://github.com/AI-Coach-PT/ExerSights/tree/main/app/src/assets/instructions).
 
-5. Register your exercise in [content.json](/app/src/assets/content.json) and [content.js](/app/src/assets/content.js). 
+5. Register your exercise in [content.json](https://github.com/AI-Coach-PT/ExerSights/blob/main/app/src/assets/content.json) and [content.js](https://github.com/AI-Coach-PT/ExerSights/blob/main/app/src/assets/content.js). 
 

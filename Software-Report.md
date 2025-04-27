@@ -13,7 +13,7 @@ When it comes to development, we work in this GitHub repository. The main branch
 
 ### Project Architecture
 
-![Architecture Image](docs/images/Architecture.png)
+![Architecture Image](https://github.com/AI-Coach-PT/ExerSights/blob/main/docs/images/Architecture.png)
 
 ExerSights is a web application built with three main technologies: React.js (React), MediaPipe Solutions, and Firebase. The web app can be accessed via a standard web browser or downloaded as a Progressive Web App (PWA) to use offline if desired.
 
